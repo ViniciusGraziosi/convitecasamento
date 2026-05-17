@@ -1,0 +1,164 @@
+body {
+    background-color: #f9faf8; /* Verde água bem clarinho da foto */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.convite-container {
+    background-color: #f9f9f7; /* Fundo do papel levemente off-white */
+    width: 90%;
+    max-width: 450px;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative;
+    color: #444;
+}
+
+/* Flores simuladas no topo */
+.flores-topo {
+    width: 100%;
+    height: 80px;
+    background-image: url('https://i.ibb.co/L8N4T8f/flowers-top.png'); /* Exemplo de flores */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.7;
+}
+
+.frase-topo {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.play-section {
+    margin: 20px 0;
+}
+
+.botao-play {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #666;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.instrucao {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #666;
+}
+
+.nomes {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    font-weight: normal;
+    margin: 20px 0;
+    color: #333;
+}
+
+.monograma {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    letter-spacing: 5px;
+    color: rgba(0,0,0,0.05); /* Efeito de marca d'água */
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.bencaos, .texto-chamada {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.pais {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin: 30px 0;
+    padding: 0 10px;
+}
+
+.data-container {
+    margin: 20px auto;
+    width: 80%;
+}
+
+.linha {
+    height: 1px;
+    background-color: #333;
+    width: 100%;
+}
+
+.data-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.mes, .ano {
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+.dia {
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.horario {
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+/* Contador */
+.contador {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 40px 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.tempo {
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.tempo span {
+    display: block;
+    font-size: 8px;
+    color: #888;
+}
+
+.cerimonia-titulo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    font-weight: normal;
+    margin: 30px 0 10px;
+}
+
+.local-nome {
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.endereco {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #777;
+}

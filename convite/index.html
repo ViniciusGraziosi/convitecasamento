@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite de Casamento - Daniele e Vinicius</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS INTEGRADO E RESPONSIVO */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: lch(12.25% 0 296.81);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            padding: 20px 10px; /* Margem nas laterais para telas pequenas */
+        }
+
+        .convite-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 450px;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            color: #444;
+            border-radius: 5px;
+        }
+
+        /* Flores no topo */
+        .flores-topo {
+            width: 100%;
+            height: 100px;
+            background-image: url('https://www.transparentpng.com/download/floral/flower-decoration-top-transparent-png-3.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            margin-bottom: 3px;
+        }
+
+        .frase-topo {
+            font-size: 11px;
+            font-style: italic;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .play-section {
+            margin-bottom: 30px;
+            cursor: pointer;
+        }
+
+        .botao-play {
+            width: 40px;
+            height: 40px;
+            border: 1px solid #666;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            margin-bottom: 8px;
+            transition: 0.3s;
+        }
+
+        .botao-play:hover { background: #eee; }
+
+        .instrucao {
+            font-size: 9px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #888;
+        }
+
+        .nomes {
+            font-family: 'Great Vibes', cursive;
+            font-size: 42px;
+            font-weight: normal;
+            margin: 10px 0;
+            color: #2c3e50;
+        }
+
+        .bencaos {
+            font-size: 10px;
+            letter-spacing: 1px;
+            margin: 30px 0 15px;
+        }
+
+        /* Sessão dos Pais Responsiva com Flexbox */
+        .pais {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap; /* Quebra linha em telas muito pequenas */
+            gap: 15px;
+            font-size: 11px;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .pais div {
+            flex: 1 1 160px; /* Garante alinhamento nos celulares */
+        }
+
+        .data-container {
+            margin: 20px auto;
+            width: 85%;
+        }
+
+        .linha { height: 1px; background-color: #ccc; width: 100%; }
+
+        .data-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            padding: 10px 0;
+        }
+
+        .mes, .ano { font-size: 18px; letter-spacing: 2px; }
+        .dia { font-size: 50px; font-weight: 300; color: #333; }
+
+        .horario { font-size: 14px; letter-spacing: 5px; margin-bottom: 30px; }
+
+        /* Estilo do Contador Adaptável */
+        .contador {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin: 1px;
+            background: #f1f1f1;
+            padding: 15px 10px;
+            border-radius: 8px;
+        }
+
+        .tempo { font-size: 20px; font-weight: 400; color: #333; flex: 1; }
+        .tempo span { display: block; font-size: 8px; color: #999; margin-top: 5px; letter-spacing: 1px; }
+        .divisor { font-size: 18px; color: #ccc; padding-bottom: 15px; }
+
+        .cerimonia-titulo {
+            font-family: 'Great Vibes', cursive;
+            font-size: 35px;
+            margin: 20px 0 10px;
+        }
+
+        /* Imagem da igreja se ajustando ao tamanho da tela */
+        .imagem-igreja {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        .botoes-acao {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: #fff;
+            background-color: #000000;
+            padding: 12px;
+            border-radius: 5px;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .frasefinal{
+            font-size: 10px;
+            letter-spacing: 1px;
+            margin: 30px 0 15px;
+        }
+            
+        
+        
+
+        .btn:hover { 
+            background-color: #333333; /* Corrigido para não sumir o texto */
+        }
+
+        /* Media Query para celulares muito pequenos (Ajuste fino) */
+        @media (max-width: 360px) {
+            .nomes { font-size: 36px; }
+            .dia { font-size: 40px; }
+            .tempo { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="convite-container">
+         
+        <div class="flores-topo"></div>
+       
+        <p class="frase-topo">“Para que todos vejam, e saibam, e considerem, e juntamente entendam que a mão do senhor fez isto" (Isaías 41:20)</p>
+
+        <div class="play-section" onclick="tocarMusica()">
+            <div class="botao-play" id="icone">▶</div>
+            <p class="instrucao">Aperte o play e deslize</p>
+            <audio id="meuAudio" src="PARA TI EU VOU com Letra - Central 3 - LOUVOR COM LETRA (youtube).mp3"></audio>
+        </div>
+
+        <script>
+        function tocarMusica() {
+            const audio = document.getElementById('meuAudio');
+            const icone = document.getElementById('icone');
+            
+            if (audio.paused) {
+                audio.play();
+                icone.innerText = "⏸";
+            } else {
+                audio.pause();
+                icone.innerText = "▶";
+            }
+        }
+        </script>
+
+        <h1 class="nomes">Daniele e Vinicius</h1>
+
+        <p class="bencaos">COM AS BENÇÃOS DE DEUS E DE NOSSOS PAIS</p>
+
+        <div class="pais">
+            <div><strong>Nilda Ramos<br>Antonio Caetano</strong></div>
+            <div><strong>Sandra Graziosi<br>Paulo Lima</strong></div>
+        </div>
+
+        <p class="instrucao">Convidamos para a cerimônia a realizar-se no dia</p>
+
+        <div class="data-container">
+            <div class="linha"></div>
+            <div class="data-grid">
+                <span class="mes">JULHO</span>
+                <span class="dia">11</span>
+                <span class="ano">2026</span>
+            </div>
+            <div class="linha"></div>
+        </div>
+
+        <p class="horario">SÁBADO, ÀS 17:00H</p>
+        <p class="horario" style="margin-bottom: 10px; font-size: 12px; color: #777;">FALTAM</p>
+
+        <div class="contador" id="contador">
+            <div class="tempo" id="dias">00<span>DIAS</span></div>
+            <div class="divisor">:</div>
+            <div class="tempo" id="horas">00<span>HORAS</span></div>
+            <div class="divisor">:</div>
+            <div class="tempo" id="minutos">00<span>MINUTOS</span></div>
+            <div class="divisor">:</div>
+            <div class="tempo" id="segundos">00<span>SEGUNDOS</span></div>
+        </div>
+
+        <h2 class="cerimonia-titulo">Cerimônia</h2>
+
+        <div>
+            <!-- Imagem com classe responsiva e largura máxima definida pelo CSS -->
+            <img src="igrejanova.png.jpeg" alt="Igreja" class="imagem-igreja" width="300">
+        </div>
+
+        <div class="botoes-acao">
+            <a href="https://www.google.com/maps/place/R+Orat%C3%B3rio,+3113+-+Parque+das+Na%C3%A7%C3%B5es,+Santo+Andr%C3%A9+-+SP,+09380-240/@-23.6279765,-46.5125463,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce6804c6a28bc3:0x82e364b4b54797f!8m2!3d-23.6279814!4d-46.5099714!16s%2Fg%2F11b8vc349n?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn"> Ver Localização</a>
+            <a href="https://www.precolandia.com.br/gift-list-details/view/daniele-e-vinicius" class="btn"> Lista de presentes</a>
+            <a href="https://confirmacaochurrascaria.netlify.app/" class="btn">reservar churrascaria</a>
+
+           
+        
+        </div>
+
+        <div class="frasefinal">
+
+             <h4>"SEU CARINHO E PRESENÇA TORNAM NOSSO CASAMENTO AINDA MAIS ESPECIAL"</h4>
+        </div>
+        
+
+        
+
+        
+    </div>
+
+    <script>
+        // JAVASCRIPT DA CONTAGEM REGRESSIVA
+        const dataEvento = new Date("july 11, 2026 17:00:00").getTime();
+
+        const x = setInterval(function() {
+            const agora = new Date().getTime();
+            const distancia = dataEvento - agora;
+
+            const d = Math.floor(distancia / (1000 * 60 * 60 * 24));
+            const h = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const m = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+            const s = Math.floor((distancia % (1000 * 60)) / 1000);
+
+            document.getElementById("dias").innerHTML = d + "<span>DIAS</span>";
+            document.getElementById("horas").innerHTML = h.toString().padStart(2, '0') + "<span>HORAS</span>";
+            document.getElementById("minutos").innerHTML = m.toString().padStart(2, '0') + "<span>MINUTOS</span>";
+            document.getElementById("segundos").innerHTML = s.toString().padStart(2, '0') + "<span>SEGUNDOS</span>";
+
+            if (distancia < 0) {
+                clearInterval(x);
+                document.getElementById("contador").innerHTML = "É HOJE! 🎉";
+            }
+        }, 1000);
+    </script>
+    
+
+</body>
+</html>
